@@ -1,0 +1,11 @@
+group	label	showSelected1
+1	Cluster 213: 432/558 pixels shown, logFC -4.5 to 1.8, log10(p) 0.0 to 5.2	213
+1	Cluster 560: 1156/4262 pixels shown, logFC -4.4 to 2.0, log10(p) 0.0 to 13.5	560
+1	Cluster 616: 7/626 pixels shown, logFC -0.3 to 2.4, log10(p) 0.0 to 6.5	616
+1	Cluster 679: 246/246 pixels shown, logFC -1.9 to 0.5, log10(p) 0.0 to 7.0	679
+1	Cluster 1039: 99/466 pixels shown, logFC -3.9 to 0.4, log10(p) 0.0 to 7.1	1039
+1	Cluster 1278: 10/948 pixels shown, logFC -3.7 to 2.8, log10(p) 0.0 to 5.8	1278
+1	Cluster 2391: 22/22 pixels shown, logFC -4.8 to -1.9, log10(p) 0.6 to 2.7	2391
+1	Cluster 2976: 37/37 pixels shown, logFC -5.0 to -1.1, log10(p) 0.8 to 5.3	2976
+1	Cluster 3092: 131/131 pixels shown, logFC -4.2 to 0.7, log10(p) 0.0 to 5.7	3092
+1	Cluster 3507: 21/468 pixels shown, logFC -1.0 to 3.7, log10(p) 0.0 to 6.2	3507
